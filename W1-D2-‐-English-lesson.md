@@ -1,5 +1,6 @@
 # 新单词 & 早上练习
 Video：https://meeting.tencent.com/v2/cloud-record/share?id=6bff799c-ce09-4895-afdf-073712b9651c&from=3 Pwd：RXpM
+
 Week1Day2 Transcript https://docs.google.com/document/d/1_F8MISoJK12S0c6JFzuMHs2x7r7XUS1JrCUy1aH2d9E/edit?usp=sharing
 
 # 晚上
